@@ -4,8 +4,9 @@ HorrorGame é um jogo de horror em 2D desenvolvido no Unity. O jogador explora u
 
 O projeto foi desenvolvido por **Rui Silva** no âmbito do mestrado em Computer Games Programming.
 
-[![Ver demonstração no YouTube](https://www.youtube.com/watch?v=UCmuo3ThDc0)](https://youtube.com)
+## Vídeo de apresentação
 
+[![Ver o vídeo no YouTube](https://img.youtube.com/vi/UCmuo3ThDc0/maxresdefault.jpg)](https://www.youtube.com/watch?v=UCmuo3ThDc0)
 
 ## Objetivo
 
